@@ -1,0 +1,15 @@
+# Downloaded dataset (auto-downloads via PyTorch Geometric)
+elliptic/
+/content/elliptic/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Model cache
+.cache/
+*.safetensors
+
+# OS
+.DS_Store
